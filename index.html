@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>The Fixer - Racquel Stephens, Executive Support Specialist</title>
+<title>The Fixer Co - Racquel Stephens, Executive Support Specialist</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Forum&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,700;1,300&display=swap" rel="stylesheet">
@@ -419,6 +419,22 @@
     opacity: 1;
     inset: -5px;
   }
+  .project-note {
+    background: var(--cream);
+    border-left: 2px solid var(--rose);
+    border-radius: 2px;
+    padding: 30px 34px;
+    margin-top: 44px;
+  }
+  .project-note h3 {
+    font-size: 19px;
+    margin-bottom: 8px;
+  }
+  .project-note p {
+    font-size: 14.5px;
+    color: var(--oak);
+    max-width: 720px;
+  }
   .package-note {
     text-align: center;
     margin-top: 40px;
@@ -502,6 +518,103 @@
     color: var(--walnut);
   }
 
+  /* ---------- Testimonials ---------- */
+  .testimonials { background: var(--cream); }
+  .testi-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+    gap: 28px;
+    margin-top: 8px;
+  }
+  .testi-feature {
+    background: var(--linen);
+    border-left: 3px solid var(--rose);
+    border-radius: 2px;
+    padding: 44px 48px;
+    margin-bottom: 28px;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 48px;
+    align-items: start;
+  }
+  @media (max-width: 800px) {
+    .testi-feature {
+      grid-template-columns: 1fr;
+      gap: 24px;
+      padding: 34px 28px;
+    }
+  }
+  .testi-feature .testi-author { margin-top: 0; }
+  .testi-feature-body p {
+    font-size: 16.5px;
+    line-height: 1.7;
+    color: var(--oak);
+    margin-bottom: 16px;
+  }
+  .testi-feature-body p:last-child { margin-bottom: 0; }
+  .testi-feature-body p:first-child::before {
+    content: '\201C';
+    font-family: 'Forum', serif;
+    color: var(--rose);
+    font-size: 32px;
+    line-height: 0;
+    vertical-align: -0.35em;
+    margin-right: 3px;
+  }
+  .testi-feature-body p:last-child::after {
+    content: '\201D';
+    font-family: 'Forum', serif;
+    color: var(--rose);
+    font-size: 32px;
+    line-height: 0;
+    vertical-align: -0.35em;
+    margin-left: 3px;
+  }
+  .testi-card {
+    background: var(--linen);
+    border-radius: 2px;
+    padding: 36px 34px;
+    display: flex;
+    flex-direction: column;
+  }
+  .testi-quote {
+    font-size: 17px;
+    line-height: 1.6;
+    color: var(--oak);
+    margin-bottom: 24px;
+  }
+  .testi-quote::before {
+    content: '\201C';
+    font-family: 'Forum', serif;
+    color: var(--rose);
+    font-size: 32px;
+    line-height: 0;
+    vertical-align: -0.35em;
+    margin-right: 3px;
+  }
+  .testi-quote::after {
+    content: '\201D';
+    font-family: 'Forum', serif;
+    color: var(--rose);
+    font-size: 32px;
+    line-height: 0;
+    vertical-align: -0.35em;
+    margin-left: 3px;
+  }
+  .testi-author { margin-top: auto; }
+  .testi-name {
+    display: block;
+    font-weight: 500;
+    color: var(--walnut);
+    font-size: 15px;
+  }
+  .testi-role {
+    display: block;
+    font-size: 13px;
+    color: var(--taupe);
+    margin-top: 3px;
+  }
+
   /* ---------- CTA band ---------- */
   .cta-band {
     background: var(--walnut);
@@ -573,12 +686,13 @@
 
 <nav>
   <div class="wrap">
-    <div class="logo">The Fixer</div>
+    <div class="logo">The Fixer Co</div>
     <div class="nav-links">
       <a href="#about">About</a>
       <a href="#services">Services</a>
       <a href="#packages">Packages</a>
       <a href="#about-me">About Me</a>
+      <a href="#testimonials">Kind Words</a>
     </div>
     <a href="#book" class="nav-cta">Book a chat</a>
   </div>
@@ -588,7 +702,7 @@
   <div class="wrap">
     <div class="hero-eyebrow">Australian-based · Executive Support Specialist</div>
     <h1>The admin that never seems to go away. <em>Finally, handled.</em></h1>
-    <p class="hero-sub">Hello! I'm Racquel. I help small business owners take back their time by sorting the inbox, managing the calendar, and handling the documents, to a standard you'd expect from a senior EA.</p>
+    <p class="hero-sub">Hello, I'm Racquel, founder of The Fixer Co. We help small business owners take back their time by sorting the inbox, managing the calendar, and handling the documents, to a standard you'd expect from a senior EA.</p>
     <div class="hero-actions">
       <a href="#book" class="btn-primary">Book a free chat</a>
       <a href="#services" class="btn-secondary">See how I can help</a>
@@ -1011,9 +1125,9 @@ DXvX+CIuOJx7wjTXiUB5jGrADkrxCCtxUU1ZP//Z" alt="Racquel Stephens" class="about-po
         <div class="section-label">About</div>
         <h2 class="section-title reveal">Still running your business and doing all the admin yourself?</h2>
         <p class="reveal">Most business owners didn't start their business to spend half their week on emails, paperwork, and chasing their calendar. But that's exactly where a lot of time ends up going.</p>
-        <p class="reveal">I started 'The Fixer' because I kept meeting business owners who were brilliant at what they do, but drowning in the admin that comes with running a business. The inbox that's gotten away from them, the calendar that needs sorting, the documents that keep getting pushed to "later."</p>
+        <p class="reveal">I started The Fixer Co because I kept meeting business owners who were brilliant at what they do, but drowning in the admin that comes with running a business. The inbox that's gotten away from them, the calendar that needs sorting, the documents that keep getting pushed to "later."</p>
         <p class="pull-quote reveal">The less time you spend working in your business, the more time you have to work on it.</p>
-        <p class="reveal">I'm based in Australia, I work Australian business hours, and I genuinely like getting to know the businesses I work with. Not just the tasks, but how things actually run day to day.</p>
+        <p class="reveal">We're based in Australia, we work Australian business hours, and we genuinely like getting to know the businesses we work with. Not just the tasks, but how things actually run day to day. And because support can scale when you need it, the help is there whether it's a steady week or a busy one.</p>
         <p class="reveal">If that sounds like something your business could use, I'd love to chat and see how I can help.</p>
 
         <div class="stat-row reveal">
@@ -1039,7 +1153,7 @@ DXvX+CIuOJx7wjTXiUB5jGrADkrxCCtxUU1ZP//Z" alt="Racquel Stephens" class="about-po
   <div class="wrap">
     <div class="section-label">Services</div>
     <h2 class="section-title reveal">Admin support, covered end to end.</h2>
-    <p class="section-intro reveal">Every business is different, so the mix of support is built around what you actually need. Here are the areas I work across most.</p>
+    <p class="section-intro reveal">Every business is different, so the mix of support is built around what you actually need. Here are the areas we work across most.</p>
   </div>
   <div class="wrap">
     <div class="services-grid reveal">
@@ -1060,8 +1174,8 @@ DXvX+CIuOJx7wjTXiUB5jGrADkrxCCtxUU1ZP//Z" alt="Racquel Stephens" class="about-po
       </div>
       <div class="service-card">
         <span class="num">04</span>
-        <h3>SOPs &amp; Templates</h3>
-        <p>Processes written down clearly, so your business runs the same way every time.</p>
+        <h3>SOPs &amp; Systems</h3>
+        <p>Your processes documented and built out properly, so the business runs the same way every time, with or without you.</p>
       </div>
       <div class="service-card">
         <span class="num">05</span>
@@ -1109,37 +1223,41 @@ DXvX+CIuOJx7wjTXiUB5jGrADkrxCCtxUU1ZP//Z" alt="Racquel Stephens" class="about-po
 
       <div class="package-card reveal">
         <h3>Full Support</h3>
-        <span class="package-tag">For owners who want an embedded EA</span>
+        <span class="package-tag">For owners who want embedded support</span>
         <ul>
           <li>Full inbox &amp; calendar management</li>
-          <li>Ongoing document &amp; SOP work</li>
-          <li>Basic social media scheduling</li>
+          <li>Ongoing document &amp; template work</li>
+          <li>Regular social media scheduling</li>
           <li>Monthly admin review</li>
         </ul>
         <a href="#book" class="package-cta">Ask about this package</a>
       </div>
     </div>
-    <p class="package-note">Pricing is discussed during your chat, based on what your business actually needs.</p>
+    <div class="project-note reveal">
+      <h3>Systems and SOP builds</h3>
+      <p>Full SOP suites, staff handbooks, and systems built from scratch are usually where the biggest time savings come from. That work is scoped and quoted separately, so it gets proper attention instead of competing with your week to week admin.</p>
+    </div>
+    <p class="package-note">After our chat, you'll get a tailored proposal built around what your business actually needs.</p>
   </div>
 </section>
 
 <section class="difference">
   <div class="wrap">
     <div class="section-label">The Difference</div>
-    <h2 class="section-title reveal">Why business owners choose to work with me.</h2>
-    <p class="section-intro reveal">Good admin support is about more than clearing a to-do list. Here's what working with me actually looks like.</p>
+    <h2 class="section-title reveal">Why business owners choose The Fixer Co.</h2>
+    <p class="section-intro reveal">Good admin support is about more than clearing a to-do list. Here's what working with us actually looks like.</p>
     <div class="diff-grid">
       <div class="diff-item reveal">
         <h3>Local &amp; present</h3>
-        <p>I work Australian business hours, which means you can reach me when something comes up. No overnight delays, no briefing someone at the end of your day and hoping for the best in the morning.</p>
+        <p>We work Australian business hours, which means you can reach us when something comes up. No overnight delays, no briefing someone at the end of your day and hoping for the best in the morning.</p>
       </div>
       <div class="diff-item reveal">
         <h3>Business-minded</h3>
-        <p>I don't just execute tasks, I understand the commercial context behind them. That means fewer back-and-forth questions, and work that actually fits the way your business operates.</p>
+        <p>We don't just execute tasks, we understand the commercial context behind them. That means fewer back-and-forth questions, and work that actually fits the way your business operates.</p>
       </div>
       <div class="diff-item reveal">
         <h3>Invested in your business</h3>
-        <p>I take time to learn how your business runs, not just what's on the list. Over time, that means I can spot what's causing a problem, not just clear the symptom, and the support becomes genuinely useful rather than just reactive.</p>
+        <p>We take time to learn how your business runs, not just what's on the list. Over time, that means we can spot what's causing a problem, not just clear the symptom, and the support becomes genuinely useful rather than just reactive.</p>
       </div>
     </div>
   </div>
@@ -1184,18 +1302,62 @@ DXvX+CIuOJx7wjTXiUB5jGrADkrxCCtxUU1ZP//Z" alt="Racquel Stephens" class="about-po
   </div>
 </section>
 
+<section class="testimonials" id="testimonials">
+  <div class="wrap">
+    <div class="section-label">Kind Words</div>
+    <h2 class="section-title reveal">What clients say.</h2>
+    <p class="section-intro reveal">A few words from the business owners we work with.</p>
+    <div class="testi-feature reveal">
+      <div class="testi-feature-body">
+        <p>We've had the pleasure of working with Racquel and The Fixer Co across both Tradies In Business and Queensland Repairs &amp; Maintenance, and they've become a valued extension of our team.</p>
+        <p>Racquel is reliable, proactive and genuinely invested in helping our businesses run more efficiently. Whether it's implementing systems, managing admin, improving processes or keeping projects moving, her attention to detail and willingness to jump in wherever needed has made a real difference.</p>
+        <p>Communication is always clear, deadlines are met, and we know we can trust The Fixer to get things done to a high standard. They've helped us free up time to focus on growing our businesses, while giving us confidence that the day-to-day operations are being taken care of.</p>
+        <p>If you're looking for a team that is organised, dependable and genuinely cares about your success, I wouldn't hesitate to recommend Racquel and The Fixer Co. They've been a fantastic support to both of our businesses, and we look forward to continuing to work with them.</p>
+      </div>
+      <div class="testi-author">
+        <span class="testi-name">Nicole</span>
+        <span class="testi-role">Founder, Tradies in Business</span>
+        <span class="testi-role">Owner, Queensland Repairs &amp; Maintenance</span>
+      </div>
+    </div>
+    <div class="testi-grid reveal">
+      <div class="testi-card">
+        <p class="testi-quote">Having The Fixer on board meant our calendar, inbox, purchasing and documentation were simply handled, with nothing late, nothing inaccurate, and nothing needing a second pass. What set them apart was that they didn't stop at the task in front of them. They took the time to learn how the business actually worked, then built processes and brought AI in where it made sense, setting things up to keep running whether they're in the seat or not. That's not something you get from most people in this space. Proactive, thorough, and easy to work with.</p>
+        <div class="testi-author">
+          <span class="testi-name">Blake</span>
+          <span class="testi-role">CEO &amp; Founder, Growth AI</span>
+        </div>
+      </div>
+      <div class="testi-card">
+        <p class="testi-quote">Our business uses "The Fixer" regularly. Their professional attitude and brilliant communication are paramount to us being able to deliver accurate scheduling and CRM services. Honestly, we'd be lost without Racquel and the team. They save us so much time every week. Being based locally, means we can communicate quickly between our business and "The Fixer". I highly recommend them to any other small business that is looking for help managing their admin services without having the pressure of employees.</p>
+        <div class="testi-author">
+          <span class="testi-name">Adam</span>
+          <span class="testi-role">Business Manager, Queensland Repairs &amp; Maintenance</span>
+        </div>
+      </div>
+      <div class="testi-card">
+        <p class="testi-quote">We originally engaged Racquel to support with improving and mapping our operating procedures, her ability to quickly understand how we operate and identify opportunities for improvement has been outstanding and we have now engaged Racquel to support us on an ongoing basis to make our business more efficient. Racquel has a unique ability to turn complex, messy processes into clear, streamlined workflows and knows all the tools to help. She's professional, knowledgeable and genuinely invested in helping businesses grow. We highly recommend Racquel to any business looking to improve their systems, customer experience and overall operations.</p>
+        <div class="testi-author">
+          <span class="testi-name">Alex and Scott</span>
+          <span class="testi-role">Managing Director &amp; General Manager, ACT Certification</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="cta-band" id="book">
   <div class="wrap">
     <div class="section-label">Let's Talk</div>
     <h2>Ready to take some admin off your plate?</h2>
-    <p>Book a free, no-obligation chat to see if I'm the right fit for your business. No pressure, just a conversation.</p>
+    <p>Book a free, no-obligation chat to see if we're the right fit for your business. No pressure, just a conversation.</p>
     <a href="https://calendly.com/racquel_stephens96/30min" target="_blank" class="btn-primary">Book a free chat on Calendly</a>
   </div>
 </section>
 
 <footer>
   <div class="wrap">
-    <div class="logo">The Fixer</div>
+    <div class="logo">The Fixer Co</div>
     <div class="foot-meta">Racquel Stephens · Executive Support Specialist<br>Australia</div>
   </div>
 </footer>
